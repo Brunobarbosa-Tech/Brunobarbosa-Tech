@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110"><style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.g{transform-box:fill-box;transform-origin:left;animation:g 4s ease-in-out infinite}@keyframes g{0%{transform:scaleX(0)}60%,100%{transform:scaleX(1)}}.b{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="0" y="4" width="900" height="102" rx="14" fill="#0b1020" /><rect x="28" y="22" width="48" height="4" rx="2" fill="#38e1ff" /><text x="88" y="29" font-size="13" fill="#97a3c6" font-weight="700" text-anchor="start">PROJETOS</text><text x="28" y="64" font-size="32" fill="#eef3ff" font-weight="900" text-anchor="start">COISAS QUE</text><text x="28" y="96" font-size="32" fill="#38e1ff" font-weight="900" text-anchor="start">EU CONSTRUÍ</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130">
+  <style>
+    .mono { font: 700 13px Consolas, monospace; letter-spacing: 3px; }
+    .big { font-family: Impact, 'Arial Narrow', sans-serif; font-size: 42px; }
+    .btn { animation: pulse 2.5s ease-in-out infinite; }
+    @keyframes pulse { 50% { stroke: #ffffff; } }
+  </style>
+  <rect width="900" height="130" rx="14" fill="#0c0a0b"/>
+  <rect x="28" y="22" width="36" height="2" fill="#ff2b36"/>
+  <text x="76" y="28" class="mono" fill="#ffffff">PROJETOS</text>
+  <text x="28" y="74" class="big" fill="#ffffff">COISAS QUE</text>
+  <text x="28" y="116" class="big" fill="#ff2b36">EU CONSTRUÍ</text>
+  <rect class="btn" x="712" y="72" width="160" height="40" rx="20" fill="none" stroke="#ff2b36" stroke-width="2"/>
+  <text x="792" y="97" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Ver portfólio ↗</text>
+</svg>
