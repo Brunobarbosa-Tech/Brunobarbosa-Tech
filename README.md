@@ -23,7 +23,12 @@
 </p>
 
 <p align="center">
-  <img src="./assets/rodape.svg" width="100%" alt="Rodapé Bruno Barbosa"/>
+  <a href="https://github.com/Brunobarbosa-Tech?tab=repositories&q=senai"><img src="bruno-readme/bruno-readme/assets/projeto-senai.svg" width="49%" alt="Projeto Senai"></a>
+  <a href="https://github.com/Brunobarbosa-Tech?tab=repositories&q=pokedex"><img src="bruno-readme/bruno-readme/assets/projeto-pokedex.svg" width="49%" alt="APIs Pokédex"></a>
+</p>
+
+<p align="center">
+  <img src="bruno-readme/bruno-readme/assets/rodape.svg" width="100%" alt="Rodapé Bruno Barbosa"/>
 </p>
 
 <img src="bruno-readme/bruno-readme/assets/contato.svg" width="100%" alt="Vamos conversar sobre uma oportunidade?">
