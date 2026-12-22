@@ -25,9 +25,10 @@
 <img src="bruno-readme/bruno-readme/assets/titulo-contribuicoes.svg" width="100%" alt="Uma cobrinha passando por aqui">
 <p align="center"><img src="https://raw.githubusercontent.com/Brunobarbosa-Tech/Brunobarbosa-Tech/output/cobrinha.svg" width="100%" alt="Cobrinha comendo minhas contribuições"></p>
 
-<img src="bruno-readme/bruno-readme/assets/titulo-contato.svg" width="100%" alt="Contato">
+<img src="bruno-readme/bruno-readme/assets/contato.svg" width="100%" alt="Vamos conversar sobre uma oportunidade?">
 <p align="center">
-  <a href="https://github.com/Brunobarbosa-Tech"><b>github</b></a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/br-barbosa"><b>linkedin</b></a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/mockycode"><b>instagram @mockycode</b></a>
+  <a href="https://github.com/Brunobarbosa-Tech"><img src="https://img.shields.io/badge/GitHub-e3141f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/br-barbosa"><img src="https://img.shields.io/badge/LinkedIn-e3141f?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://instagram.com/mockycode"><img src="https://img.shields.io/badge/Instagram-e3141f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://wa.me/5511998913041"><img src="https://img.shields.io/badge/WhatsApp-e3141f?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
