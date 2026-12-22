@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270">
+  <style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #f2f0ea; }
+    .mono { font: 700 11px Consolas, monospace; letter-spacing: 2px; fill: #a9abb5; }
+    .dot { animation: p 1.5s ease-in-out infinite; }
+    @keyframes p { 50% { opacity: .2; } }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#4a4c55"/>
+    </linearGradient>
+    <linearGradient id="shine">
+      <stop offset="0" stop-color="#ff3b46" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ff3b46"/>
+      <stop offset="1" stop-color="#ff3b46" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="nome">
+      <text x="30" y="220" textLength="840" lengthAdjust="spacingAndGlyphs" style="font: 900 110px 'Segoe UI', Arial, sans-serif">BRUNO BARBOSA</text>
+    </clipPath>
+  </defs>
+
+  <rect width="900" height="270" rx="16" fill="#0c0c0f"/>
+
+  <text x="30" y="45" class="mono">// ARQUITETURA DO SISTEMA</text>
+  <text x="30" y="70">Back-End Developer</text>
+
+  <text x="280" y="45" class="mono">// STATUS</text>
+  <circle class="dot" cx="284" cy="65" r="4" fill="#ff3b46"/>
+  <text x="296" y="70">Aberto a oportunidades</text>
+
+  <text x="520" y="45" class="mono">// NAVEGAÇÃO</text>
+  <text x="520" y="70">Ver trabalho →</text>
+
+  <text x="740" y="45" class="mono">// REGIÃO</text>
+  <text x="740" y="70">São Paulo</text>
+
+  <g clip-path="url(#nome)">
+    <rect x="30" y="120" width="840" height="120" fill="url(#g)"/>
+    <rect x="-200" y="120" width="160" height="120" fill="url(#shine)">
+      <animate attributeName="x" values="-200;920;920" keyTimes="0;0.6;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="30" y="252" class="mono">© 2026 BRUNO BARBOSA</text>
+  <text x="870" y="252" class="mono" text-anchor="end">MOCKYCODE</text>
+</svg>
