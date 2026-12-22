@@ -3,8 +3,6 @@
 <img src="bruno-readme/bruno-readme/assets/titulo-sobre.svg" width="100%" alt="Sobre">
 <img src="bruno-readme/bruno-readme/assets/sobre-codigo.svg" width="100%" alt="Sobre o Bruno em C#">
 
-Minha trajetória começou nas rotinas financeiras, como Auxiliar de Tesouraria na <b>Rede D'Or</b>. Em 2025, fui estagiar na <b>Vivo</b>, com análise de dados em Contabilidade, onde passei a usar tecnologia para simplificar e automatizar processos. Ajudei a criar um portal em Power Apps e desenvolvi com colegas um dashboard em Power BI para acompanhar ciclos de billing.
-
 <img src="bruno-readme/bruno-readme/assets/titulo-stack.svg" width="100%" alt="Stack">
 <img src="bruno-readme/bruno-readme/assets/stack.svg" width="100%" alt="Tecnologias">
 
