@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <style>
+    text { font: 17px Consolas, monospace; fill: #ffffff; white-space: pre; }
+    .r { fill: #ff2b36; font-weight: 700; }
+    .s { fill: #ffb3b8; }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect x="1" y="1" width="898" height="398" rx="16" fill="#0c0a0b" stroke="#3a1a1d"/>
+  <circle cx="30" cy="28" r="6" fill="#ff2b36"/>
+  <circle cx="50" cy="28" r="6" fill="#ffffff"/>
+  <circle cx="70" cy="28" r="6" fill="#3a1a1d"/>
+  <text x="860" y="33" text-anchor="end" class="s">Bruno.cs</text>
+
+  <clipPath id="l1"><rect x="40" y="62" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;820;820" keyTimes="0;0;0.06;1"/></rect></clipPath>
+  <clipPath id="l2"><rect x="40" y="92" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;820;820" keyTimes="0;0.04;0.07;1"/></rect></clipPath>
+  <clipPath id="l3"><rect x="40" y="122" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;820;820" keyTimes="0;0.07;0.14;1"/></rect></clipPath>
+  <clipPath id="l4"><rect x="40" y="152" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;820;820" keyTimes="0;0.14;0.21;1"/></rect></clipPath>
+  <clipPath id="l5"><rect x="40" y="182" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;820;820" keyTimes="0;0.21;0.28;1"/></rect></clipPath>
+  <clipPath id="l6"><rect x="40" y="212" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;820;820" keyTimes="0;0.28;0.35;1"/></rect></clipPath>
+  <clipPath id="l7"><rect x="40" y="242" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;820;820" keyTimes="0;0.35;0.42;1"/></rect></clipPath>
+  <clipPath id="l8"><rect x="40" y="272" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;820;820" keyTimes="0;0.42;0.5;1"/></rect></clipPath>
+  <clipPath id="l9"><rect x="40" y="302" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" values="0;0;820;820" keyTimes="0;0.5;0.53;1"/></rect></clipPath>
+
+  <text x="40" y="82" clip-path="url(#l1)"><tspan class="r">var</tspan> bruno = <tspan class="r">new</tspan></text>
+  <text x="40" y="112" clip-path="url(#l2)">{</text>
+  <text x="80" y="142" clip-path="url(#l3)">Cargo = <tspan class="s">"Desenvolvedor Back-End em formação"</tspan>,</text>
+  <text x="80" y="172" clip-path="url(#l4)">Tecnologias = <tspan class="r">new</tspan>[] { <tspan class="s">"C#", "Python", "SQL", "JavaScript"</tspan> },</text>
+  <text x="80" y="202" clip-path="url(#l5)">Estudando = <tspan class="s">"Sistemas para Internet no SENAC"</tspan>,</text>
+  <text x="80" y="232" clip-path="url(#l6)">Construindo = <tspan class="r">new</tspan>[] { <tspan class="s">"Mockycode"</tspan> },</text>
+  <text x="80" y="262" clip-path="url(#l7)">Local = <tspan class="s">"São Paulo, SP"</tspan>,</text>
+  <text x="80" y="292" clip-path="url(#l8)">Mentalidade = <tspan class="s">"Automatizar o repetitivo para focar no que importa."</tspan></text>
+  <text x="40" y="322" clip-path="url(#l9)">};</text>
+  <rect class="blink" x="68" y="307" width="9" height="19" fill="#ff2b36"/>
+</svg>
