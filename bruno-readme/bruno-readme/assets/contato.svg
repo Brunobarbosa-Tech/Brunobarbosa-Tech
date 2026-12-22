@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440">
+  <style>
+    text { text-anchor: middle; fill: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; }
+    .big { font-family: Impact, 'Arial Narrow', sans-serif; font-size: 66px; }
+    .mono { font: 700 12px Consolas, monospace; letter-spacing: 3px; fill: #ff3b46; }
+    .wave { fill: none; stroke: #e3141f; transform-origin: 450px 95px; animation: w 3s ease-out infinite; }
+    .blink { animation: b 1s steps(1) infinite; }
+    @keyframes w { from { transform: scale(.4); opacity: .9; } to { transform: scale(1.3); opacity: 0; } }
+    @keyframes b { 50% { opacity: 0; } }
+  </style>
+  <defs>
+    <radialGradient id="g">
+      <stop offset="0" stop-color="#e3141f" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#e3141f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="440" rx="16" fill="#0c0c0f"/>
+  <ellipse cx="450" cy="95" rx="140" ry="95" fill="url(#g)"/>
+  <ellipse cx="450" cy="440" rx="320" ry="60" fill="url(#g)" opacity=".5"/>
+  <circle class="wave" cx="450" cy="95" r="80"/>
+  <circle class="wave" cx="450" cy="95" r="80" style="animation-delay:1s"/>
+  <circle class="wave" cx="450" cy="95" r="80" style="animation-delay:2s"/>
+  <circle cx="450" cy="95" r="40" fill="#e3141f"/>
+  <text x="450" y="105" style="font: 700 28px Consolas, monospace">&gt;<tspan class="blink">_</tspan></text>
+
+  <text x="450" y="188" class="mono">// PRECISA DE BACKUP?</text>
+  <text x="450" y="260" class="big" textLength="800" lengthAdjust="spacingAndGlyphs">VAMOS CONVERSAR SOBRE UMA</text>
+  <text x="450" y="332" class="big">OPORTUNIDADE?</text>
+  <text x="450" y="375" font-size="16">Contratando, construindo ou enfrentando um problema difícil?</text>
+  <text x="450" y="401" font-size="16">Chama que o Bruno compila uma resposta. ☕</text>
+</svg>
