@@ -22,8 +22,9 @@
   <a href="https://github.com/Brunobarbosa-Tech?tab=repositories&q=pokedex"><img src="bruno-readme/bruno-readme/assets/projeto-pokedex.svg" width="49%" alt="APIs Pokédex"></a>
 </p>
 
-<img src="bruno-readme/bruno-readme/assets/titulo-contribuicoes.svg" width="100%" alt="Uma cobrinha passando por aqui">
-<p align="center"><img src="https://raw.githubusercontent.com/Brunobarbosa-Tech/Brunobarbosa-Tech/output/cobrinha.svg" width="100%" alt="Cobrinha comendo minhas contribuições"></p>
+<p align="center">
+  <img src="./assets/rodape.svg" width="100%" alt="Rodapé Bruno Barbosa"/>
+</p>
 
 <img src="bruno-readme/bruno-readme/assets/contato.svg" width="100%" alt="Vamos conversar sobre uma oportunidade?">
 <p align="center">
