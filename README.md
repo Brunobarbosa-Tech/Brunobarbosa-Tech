@@ -1,24 +1,14 @@
 <div align="center"><img src="bruno-readme/bruno-readme/assets/banner.svg" width="100%" alt="Bruno Barbosa, back-end"></div>
 
 <img src="bruno-readme/bruno-readme/assets/titulo-sobre.svg" width="100%" alt="Sobre">
+<img src="bruno-readme/bruno-readme/assets/sobre-codigo.svg" width="100%" alt="Sobre o Bruno em C#">
 
-```typescript
-const bruno = {
-  role: "Back-End Developer em formação",
-  stack: ["C#", "Python", "SQL", "JavaScript"],
-  studying: "Sistemas para Internet no SENAC",
-  building: ["Mockycode"],
-  basedIn: "São Paulo, SP",
-  mindset: "Automatizar o repetitivo para focar no que importa.",
-};
-```
-
-Minha trajetória começou nas rotinas financeiras, como Auxiliar de Tesouraria na **Rede D'Or**. Em 2025, fui estagiar na **Vivo**, com análise de dados em Contabilidade, onde passei a usar tecnologia para simplificar e automatizar processos. Ajudei a criar um portal em Power Apps e desenvolvi com colegas um dashboard em Power BI para acompanhar ciclos de billing.
+Minha trajetória começou nas rotinas financeiras, como Auxiliar de Tesouraria na <b>Rede D'Or</b>. Em 2025, fui estagiar na <b>Vivo</b>, com análise de dados em Contabilidade, onde passei a usar tecnologia para simplificar e automatizar processos. Ajudei a criar um portal em Power Apps e desenvolvi com colegas um dashboard em Power BI para acompanhar ciclos de billing.
 
 <img src="bruno-readme/bruno-readme/assets/titulo-stack.svg" width="100%" alt="Stack">
-<img src="bruno-readme/bruno-readme/assets/stack.svg" width="100%" alt="C#, Python, SQL, API REST, JavaScript, HTML, CSS, Power BI, Power Apps, Power Automate, Git/GitHub, Figma">
+<img src="bruno-readme/bruno-readme/assets/stack.svg" width="100%" alt="Tecnologias">
 
-<img src="bruno-readme/bruno-readme/assets/status.svg" width="100%" alt="Painel de status: back-end, dados e automação, Mockycode">
+<img src="bruno-readme/bruno-readme/assets/status.svg" width="100%" alt="Painel de status">
 
 <img src="bruno-readme/bruno-readme/assets/titulo-projetos.svg" width="100%" alt="Coisas que eu construí">
 <p align="center">
