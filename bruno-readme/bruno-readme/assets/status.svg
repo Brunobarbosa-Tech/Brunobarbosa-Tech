@@ -1,46 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330">
   <style>
-    text { font: 700 13px Consolas, monospace; fill: #ffffff; }
-    .label { fill: #ff2b36; letter-spacing: 2px; font-size: 12px; }
-    .chips rect { fill: #1c1416; stroke: #3a1a1d; animation: glow 5s ease-in-out infinite; }
-    .chips text { text-anchor: middle; }
-    @keyframes glow { 0%, 20%, 100% { stroke: #3a1a1d; } 10% { stroke: #ff2b36; } }
+    text { font: 700 16px Consolas, monospace; fill: #ffffff; }
+    .red { fill: #ff2b36; }
+    .fill { fill: #ff2b36; transform-box: fill-box; transform-origin: left; animation: load 4s ease-in-out infinite; }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes load { 0% { transform: scaleX(0); } 60%, 100% { transform: scaleX(1); } }
+    @keyframes blink { 50% { opacity: 0; } }
   </style>
-  <rect x="1" y="1" width="898" height="318" rx="16" fill="#0c0a0b" stroke="#3a1a1d"/>
-  <path d="M32 73H868 M32 131H868 M32 189H868 M32 247H868" stroke="#2a1a1c"/>
+  <rect x="1" y="1" width="898" height="328" rx="18" fill="#0c0a0b" stroke="#3a1a1d"/>
+  <text x="40" y="49" class="red" style="font-size:22px">BRUNO SYSTEM // DEVELOPMENT STATUS</text>
+  <text x="805" y="45" text-anchor="end" style="font-size:14px">ONLINE</text>
+  <circle class="red blink" cx="828" cy="40" r="7"/>
+  <path d="M40 68H860" stroke="#3a1a1d"/>
 
-  <text x="36" y="49" class="label">FRONT-END</text>
-  <text x="36" y="107" class="label">BACK-END</text>
-  <text x="36" y="165" class="label">DADOS E AUTOMAÇÃO</text>
-  <text x="36" y="223" class="label">FERRAMENTAS</text>
-  <text x="36" y="281" class="label">EM EVOLUÇÃO</text>
+  <text x="40" y="110">BACK-END</text>
+  <text x="40" y="163">DADOS &amp; AUTOMAÇÃO</text>
+  <text x="40" y="216">MOCKYCODE</text>
 
-  <g class="chips" transform="translate(0,28)">
-    <rect x="250" width="56" height="32" rx="7"/><text x="278" y="21">HTML</text>
-    <rect x="314" width="48" height="32" rx="7"/><text x="338" y="21">CSS</text>
-    <rect x="370" width="104" height="32" rx="7"/><text x="422" y="21">JavaScript</text>
-    <rect x="482" width="64" height="32" rx="7"/><text x="514" y="21">Figma</text>
+  <g fill="#1c1416">
+    <rect x="240" y="96" width="560" height="18" rx="9"/>
+    <rect x="240" y="149" width="560" height="18" rx="9"/>
+    <rect x="240" y="202" width="560" height="18" rx="9"/>
   </g>
-  <g class="chips" transform="translate(0,86)">
-    <rect x="250" width="44" height="32" rx="7"/><text x="272" y="21">C#</text>
-    <rect x="302" width="72" height="32" rx="7"/><text x="338" y="21">Python</text>
-    <rect x="382" width="48" height="32" rx="7"/><text x="406" y="21">SQL</text>
-    <rect x="438" width="88" height="32" rx="7"/><text x="482" y="21">API REST</text>
-  </g>
-  <g class="chips" transform="translate(0,144)">
-    <rect x="250" width="88" height="32" rx="7"/><text x="294" y="21">Power BI</text>
-    <rect x="346" width="64" height="32" rx="7"/><text x="378" y="21">Excel</text>
-    <rect x="418" width="104" height="32" rx="7"/><text x="470" y="21">Power Apps</text>
-    <rect x="530" width="136" height="32" rx="7"/><text x="598" y="21">Power Automate</text>
-  </g>
-  <g class="chips" transform="translate(0,202)">
-    <rect x="250" width="48" height="32" rx="7"/><text x="274" y="21">Git</text>
-    <rect x="306" width="72" height="32" rx="7"/><text x="342" y="21">GitHub</text>
-    <rect x="386" width="80" height="32" rx="7"/><text x="426" y="21">Windows</text>
-    <rect x="474" width="64" height="32" rx="7"/><text x="506" y="21">Linux</text>
-  </g>
-  <g class="chips" transform="translate(0,260)">
-    <rect x="250" width="104" height="32" rx="7"/><text x="302" y="21">Databricks</text>
-    <rect x="362" width="128" height="32" rx="7"/><text x="426" y="21">IA Generativa</text>
-  </g>
+  <rect class="fill" x="240" y="96" width="560" height="18" rx="9"/>
+  <rect class="fill" x="240" y="149" width="560" height="18" rx="9" style="fill:#ffffff; animation-delay:.3s"/>
+  <rect class="fill" x="240" y="202" width="560" height="18" rx="9" style="animation-delay:.6s"/>
+
+  <text x="40" y="276" class="red">&gt; syncing development modules...</text>
+  <text x="40" y="306">&gt; ESTUDAR - CRIAR - AUTOMATIZAR - EVOLUIR</text>
+  <rect class="red blink" x="440" y="292" width="9" height="18"/>
 </svg>
